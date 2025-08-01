@@ -3,7 +3,7 @@
 import SwiftUI
 
 struct FavoritesView: View {
-    @ObservedObject var viewModel: QuoteViewModel
+    var viewModel: QuoteViewModel
 
     var body: some View {
         List {

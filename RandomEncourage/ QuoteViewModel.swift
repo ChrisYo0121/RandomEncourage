@@ -9,10 +9,10 @@
 
 import Foundation
 
-
-class QuoteViewModel: ObservableObject {
-    @Published var currentQuote: String = "呼吸，慢活"
-    @Published var favorites: [String] = []        // 新增收藏清單
+@Observable
+class QuoteViewModel {
+    var currentQuote: String = "呼吸，慢活"
+    var favorites: [String] = []        // 新增收藏清單
     
     /// 隨機選擇一句鼓勵語
     func generateRandomQuote() {
@@ -36,5 +36,4 @@ class QuoteViewModel: ObservableObject {
     func clearAllFavorites() {
         favorites.removeAll()
     }
-    
 }

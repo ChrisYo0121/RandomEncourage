@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct ContentView: View {
-    @StateObject private var viewModel = QuoteViewModel()
+    @State private var viewModel = QuoteViewModel()
     
     // 背景圖檔名稱列表（對應 Assets.xcassets → photos 內的每張圖片）
       private let photoNames = ["001", "002", "003", "004", "005"]
@@ -16,12 +16,12 @@ struct ContentView: View {
     
     
     var body: some View {
-        NavigationView {
+        NavigationStack {
             ZStack {
                 // 背景圖片
                 Image(currentBackgroundName)  // 這裡填入你的圖片名稱（需已加入 Assets.xcassets）
                     .resizable()
-                    .edgesIgnoringSafeArea(.all)
+                    .ignoresSafeArea(.all)
                 
                 
                 VStack(spacing: 40) {
@@ -108,5 +108,6 @@ struct ContentView: View {
    struct ContentView_Previews: PreviewProvider {
        static var previews: some View {
            ContentView()
+               
        }
    }
