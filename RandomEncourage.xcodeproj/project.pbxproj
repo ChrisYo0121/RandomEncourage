@@ -11,7 +11,7 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		F9B567622E3BB3AF0086213A /* Exceptions for "RandomEncourage" folder in "RandomEncourage" target */ = {
+		F9C1B0D42E4B7A530071E627 /* Exceptions for "RandomEncourage" folder in "RandomEncourage" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
@@ -24,7 +24,7 @@
 		F97ED0F62E3B3D1600BBF011 /* RandomEncourage */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				F9B567622E3BB3AF0086213A /* Exceptions for "RandomEncourage" folder in "RandomEncourage" target */,
+				F9C1B0D42E4B7A530071E627 /* Exceptions for "RandomEncourage" folder in "RandomEncourage" target */,
 			);
 			path = RandomEncourage;
 			sourceTree = "<group>";
